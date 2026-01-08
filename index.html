@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>คำนวณผ่อน</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <h2>ผ่อนบัตรประชาชน</h2>
+
+  <!-- จำนวนรายการ -->
+  <div class="inline-row">
+    <input type="number" id="itemCount" placeholder="จำนวนรายการ" min="1">
+    <span class="suffix-btn" onclick="addItems()">เพิ่ม</span>
+  </div>
+
+  <!-- รายการสินค้า -->
+  <div id="items"></div>
+
+  <!-- ดอกเบี้ย -->
+  <div class="inline-row">
+    <input type="number" id="interest" placeholder="ดอกเบี้ย">
+    <span class="suffix">%</span>
+  </div>
+
+  <!-- จำนวนเดือน -->
+  <div class="inline-row">
+    <input type="number" id="months" placeholder="จำนวนเดือนที่ผ่อน">
+    <span class="suffix">เดือน</span>
+  </div>
+
+  <!-- คำนวณ -->
+  <button class="calc-btn" onclick="calculate()">คำนวณ</button>
+
+  <!-- ผลลัพธ์ -->
+  <div id="result"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

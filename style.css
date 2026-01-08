@@ -1,0 +1,110 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  background: white;
+  color: #333;
+}
+
+.app {
+  max-width: 380px;
+  margin: auto;
+  padding: 16px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+/* input พื้นฐาน */
+input {
+  width: 100%;
+  padding: 10px 0;
+  font-size: 16px;
+  border: none;
+  outline: none;
+  background: white;
+  color: #333;
+}
+
+/* เอาลูกศร number ออก */
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* แถว inline */
+.inline-row {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #ccc;
+  margin: 6px 0;
+}
+
+.inline-row input {
+  flex: 1;
+}
+
+/* ข้อความท้ายช่อง */
+.suffix {
+  font-size: 15px;
+  color: #666;
+  padding-left: 8px;
+  white-space: nowrap;
+}
+
+/* คำว่า เพิ่ม */
+.suffix-btn {
+  font-size: 16px;
+  color: #007aff;
+  padding-left: 10px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/* ปุ่มคำนวณ */
+.calc-btn {
+  width: 100%;
+  margin-top: 14px;
+  background: white;
+  color: #333;
+  border: 1px solid #ccc;
+  padding: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 12px;
+}
+
+/* รายการสินค้า */
+.item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 4px;
+  border-bottom: 1px solid #eee;
+}
+
+.item span {
+  font-size: 13px;
+  min-width: 60px;
+  color: #555;
+}
+
+.item input {
+  flex: 1;
+}
+
+.remove {
+  background: none;
+  border: none;
+  font-size: 22px;
+  color: #ff3b30; /* สีแดงแบบ iOS */
+  cursor: pointer;
+}
+
+#result {
+  margin-top: 16px;
+  font-size: 14px;
+  line-height: 1.6;
+}
